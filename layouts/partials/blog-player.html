@@ -1,0 +1,57 @@
+<!-- 博客内嵌音乐播放器 HTML -->
+<div class="bp" id="bp" role="region" aria-label="音乐播放器">
+  <div class="bp-title" id="bp-title">
+    <div class="bp-dot"></div>
+    <span>正在播放</span>
+    <div class="bp-tb-actions">
+      <button class="bp-tb-btn" id="bp-pin" title="锁定位置">&#x1F4CC;</button>
+      <button class="bp-tb-btn" id="bp-collapse" title="收起">&#x2581;</button>
+    </div>
+  </div>
+
+  <div class="bp-body">
+    <div class="bp-cover">
+      &#x266A;
+      <div class="bp-eq"><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="bp-meta">
+      <div class="bp-name" id="bp-name">加载中…</div>
+      <div class="bp-sub" id="bp-sub"></div>
+    </div>
+
+    <div class="bp-seek">
+      <div class="bp-track" id="bp-track">
+        <div class="bp-fill" id="bp-fill"></div>
+        <div class="bp-knob" id="bp-knob"></div>
+      </div>
+      <div class="bp-times">
+        <span id="bp-cur">0:00</span><span id="bp-dur">0:00</span>
+      </div>
+    </div>
+
+    <div class="bp-ctrl">
+      <button class="bp-btn" id="bp-prev" title="上一首">&#x23EE;</button>
+      <button class="bp-btn play" id="bp-play" title="播放/暂停">&#x25B6;</button>
+      <button class="bp-btn" id="bp-next" title="下一首">&#x23ED;</button>
+    </div>
+
+    <div class="bp-row">
+      <span class="bp-ic">&#x1F508;</span>
+      <input type="range" class="bp-vol" id="bp-vol" min="0" max="1" step="0.01" value="0.8">
+      <span class="bp-ic" id="bp-vol-num">80%</span>
+    </div>
+  </div>
+
+  <!-- 收起态：一条横条 -->
+  <div class="bp-mini" id="bp-mini">
+    <div class="bp-mini-eq"><i></i><i></i><i></i></div>
+    <div class="bp-mini-name"><span class="bp-mq" id="bp-mq">加载中…</span></div>
+    <button class="bp-mini-btn" id="bp-mini-play" title="播放/暂停">&#x25B6;</button>
+    <button class="bp-mini-btn" id="bp-expand" title="展开">&#x25A2;</button>
+    <div class="bp-mini-track" id="bp-mini-track">
+      <div class="bp-mini-fill" id="bp-mini-fill"></div>
+    </div>
+  </div>
+</div>
+<audio id="bp-audio" preload="metadata"></audio>
