@@ -1,0 +1,170 @@
+/* 音乐播放器增强：拖动 + 收缩条 */
+:root {
+  --ap-x: 16px;
+  --ap-y: 16px;
+}
+
+/* 用 transform 平移，容器与内部 fixed 的 body 保持同步 */
+#aplayer.aplayer-fixed,
+#aplayer.aplayer-fixed .aplayer-body {
+  transform: translate3d(var(--ap-x), calc(-1 * var(--ap-y)), 0);
+}
+
+#aplayer.aplayer-fixed .aplayer-body {
+  transition: background-color 0.3s ease;
+}
+
+#aplayer.dragging,
+#aplayer.dragging .aplayer-body {
+  transition: none !important;
+}
+
+/* 隐藏主题自带的圆形切换按钮，改用自定义收缩按钮 */
+#aplayer.aplayer-fixed .aplayer-miniswitcher {
+  display: none !important;
+}
+
+/* 拖动热区 */
+#aplayer.aplayer-fixed .aplayer-pic,
+#aplayer.aplayer-fixed .aplayer-music {
+  cursor: grab;
+}
+
+#aplayer.dragging .aplayer-pic,
+#aplayer.dragging .aplayer-music {
+  cursor: grabbing;
+}
+
+/* 自定义收缩按钮 */
+.ap-collapse-btn {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  z-index: 10;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 50%;
+  background: rgba(128, 128, 128, 0.16);
+  color: inherit;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: opacity 0.2s ease, background-color 0.2s ease;
+}
+
+.ap-collapse-btn:hover {
+  opacity: 1;
+  background: rgba(128, 128, 128, 0.3);
+}
+
+/* 收缩后的播放条 */
+#mp-bar {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  z-index: 100;
+  display: none;
+  align-items: center;
+  gap: 10px;
+  width: 300px;
+  max-width: calc(100vw - 16px);
+  padding: 8px 10px;
+  border-radius: 999px;
+  background: var(--color-wrap, #fff);
+  border: 1px solid rgba(128, 128, 128, 0.18);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.18);
+  backdrop-filter: blur(8px);
+  transform: translate3d(var(--ap-x), calc(-1 * var(--ap-y)), 0);
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#mp-bar.dragging {
+  cursor: grabbing;
+}
+
+.mp-cover {
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+  border-radius: 50%;
+  background-color: rgba(128, 128, 128, 0.2);
+  background-size: cover;
+  background-position: center;
+}
+
+.mp-meta {
+  flex: 1 1 auto;
+  min-width: 0;
+  line-height: 1.3;
+}
+
+.mp-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-font, inherit);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mp-artist {
+  font-size: 11px;
+  color: var(--color-font, inherit);
+  opacity: 0.6;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mp-btn {
+  flex: 0 0 auto;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--color-font, inherit);
+  cursor: pointer;
+  opacity: 0.8;
+  transition: opacity 0.2s ease, background-color 0.2s ease;
+}
+
+.mp-btn:hover {
+  opacity: 1;
+  background: rgba(128, 128, 128, 0.18);
+}
+
+.mp-progress {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 3px;
+  height: 2px;
+  border-radius: 2px;
+  background: rgba(128, 128, 128, 0.25);
+  overflow: hidden;
+}
+
+.mp-progress i {
+  display: block;
+  width: 0;
+  height: 100%;
+  background: var(--color-link, #ff5252);
+  transition: width 0.2s linear;
+}
+
+@media (max-width: 768px) {
+  #mp-bar {
+    width: calc(100vw - 16px);
+  }
+}
