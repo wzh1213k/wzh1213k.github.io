@@ -1,0 +1,30 @@
+{{- $v := "20261209" -}}
+<link rel="stylesheet" href="{{ "css/gba-player.css" | relURL }}?v={{ $v }}">
+<div class="gba-embed" id="gba-embed" data-path="{{ "emulatorjs/data/" | relURL }}">
+  <div class="gba-bar">
+    <span class="gba-bar-led" aria-hidden="true"></span>
+    <span class="gba-bar-title">GAME BOY ADVANCE</span>
+    <span class="gba-bar-status" id="gba-status">等待 ROM</span>
+  </div>
+  <div
+    class="gba-drop"
+    id="gba-drop"
+    role="button"
+    tabindex="0"
+    aria-label="选择 GBA ROM 文件"
+  >
+    <div class="gba-drop-inner">
+      <span class="gba-cart" aria-hidden="true"></span>
+      <p class="gba-drop-title">把你的 GBA ROM 拖进来</p>
+      <p class="gba-drop-hint">支持 .gba / .zip，只在浏览器本地读取，<strong>不会上传</strong></p>
+      <span class="gba-pick">选择文件</span>
+    </div>
+  </div>
+  <div class="gba-player" id="gba-player" hidden></div>
+  <div class="gba-actions" id="gba-actions" hidden>
+    <button type="button" class="gba-btn" id="gba-reload">换一个 ROM</button>
+    <span class="gba-actions-tip">存档保存在浏览器本地，按 ROM 名区分</span>
+  </div>
+  <input type="file" id="gba-file" accept=".gba,.zip,.7z" hidden>
+</div>
+<script src="{{ "js/gba-player.js" | relURL }}?v={{ $v }}" defer></script>
