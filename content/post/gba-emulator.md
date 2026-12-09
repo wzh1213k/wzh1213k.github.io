@@ -1,7 +1,7 @@
 ---
 title: "在博客里塞一台 GBA"
 date: 2026-12-09T22:40:00+08:00
-cover: /images/covers/cover3.webp
+cover: /images/covers/cover1.webp
 description: "把 mGBA 编译成 WebAssembly 塞进静态博客，顺便聊聊 ROM、存档和踩过的坑。"
 tags: ["随笔", "折腾", "GBA"]
 categories: ["折腾"]
