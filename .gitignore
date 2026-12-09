@@ -1,0 +1,11 @@
+public/
+.hugo_build.lock
+resources/_gen/
+*.pyc
+.DS_Store
+public/
+
+# 废弃主题
+themes/Congo/
+themes/Stack/
+themes/PaperMod.bak/

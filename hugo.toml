@@ -1,0 +1,20 @@
+baseURL = "https://wzh1213k.github.io/"
+title = "有个网友"
+description = "记录技术、生活和思考"
+theme = "reimu"
+defaultContentLanguage = "zh-cn"
+languageCode = "zh-CN"
+hasCJKLanguage = true
+
+[languages]
+  [languages.zh-cn]
+    languageName = "简体中文"
+    weight = 1
+
+[pagination]
+  pagerSize = 10
+
+[markup]
+  [markup.highlight]
+    noClasses = false
+    lineNos = false
