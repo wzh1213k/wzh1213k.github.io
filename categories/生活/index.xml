@@ -1,5 +1,31 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>生活 on 有个网友</title><link>https://wzh1213k.github.io/categories/%E7%94%9F%E6%B4%BB/</link><description>Recent content from 有个网友</description><generator>Hugo</generator><language>zh-CN</language><copyright>本博客所有文章除特别声明外，均采用 BY-NC-SA 许可协议。转载请注明出处！</copyright><lastBuildDate>Mon, 01 Jan 2024 00:00:00 +0800</lastBuildDate><atom:link href="https://wzh1213k.github.io/categories/%E7%94%9F%E6%B4%BB/index.xml" rel="self" type="application/rss+xml"/><item><title>Hello World</title><link>https://wzh1213k.github.io/post/hello-world/</link><pubDate>Mon, 01 Jan 2024 00:00:00 +0800</pubDate><guid>https://wzh1213k.github.io/post/hello-world/</guid><description>
-<![CDATA[<h1>Hello World</h1><p>作者：有个网友</p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>生活 on 有个网友</title>
+    <link>https://wzh1213k.github.io/categories/%E7%94%9F%E6%B4%BB/</link>
+    <description>Recent content from 有个网友</description>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    
+    <copyright>本博客所有文章除特别声明外，均采用 BY-NC-SA 许可协议。转载请注明出处！</copyright>
+    
+    <lastBuildDate>Mon, 01 Jan 2024 00:00:00 +0800</lastBuildDate>
+    
+    
+    <atom:link href="https://wzh1213k.github.io/categories/%E7%94%9F%E6%B4%BB/index.xml" rel="self" type="application/rss&#43;xml" />
+    
+
+    
+    
+
+    <item>
+      <title>Hello World</title>
+      <link>https://wzh1213k.github.io/post/hello-world/</link>
+      <pubDate>Mon, 01 Jan 2024 00:00:00 &#43;0800</pubDate>
+      
+      <guid>https://wzh1213k.github.io/post/hello-world/</guid>
+      <description>
+        <![CDATA[<h1>Hello World</h1><p>作者：有个网友</p>
         
           <p>这是示例文章。把原项目 <code>content/posts/</code> 下的 4 篇文章复制到 <code>content/post/</code>（注意 Reimu 用的是 <code>post</code> 单数）即可。</p>
 <h2 id="一个小标题">
@@ -15,4 +41,12 @@
 </span></span></span><span class="line"><span class="cl"><span class="p">}</span><span class="w">
 </span></span></span></code></pre></div>
         
-        <hr><p>本文2024-01-01首发于<a href='https://wzh1213k.github.io/'>有个网友</a>，最后修改于2024-01-01</p>]]></description><category>生活</category></item></channel></rss>
+        <hr><p>本文2024-01-01首发于<a href='https://wzh1213k.github.io/'>有个网友</a>，最后修改于2024-01-01</p>]]>
+      </description>
+      
+        <category>生活</category>
+      
+    </item>
+    
+  </channel>
+</rss>

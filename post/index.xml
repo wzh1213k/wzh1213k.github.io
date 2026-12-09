@@ -1,10 +1,72 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Posts on 有个网友</title><link>https://wzh1213k.github.io/post/</link><description>Recent content from 有个网友</description><generator>Hugo</generator><language>zh-CN</language><copyright>本博客所有文章除特别声明外，均采用 BY-NC-SA 许可协议。转载请注明出处！</copyright><lastBuildDate>Fri, 15 Mar 2024 00:00:00 +0000</lastBuildDate><atom:link href="https://wzh1213k.github.io/post/index.xml" rel="self" type="application/rss+xml"/><item><title>用 Hugo 搭博客的一些坑</title><link>https://wzh1213k.github.io/post/hugo-pitfalls/</link><pubDate>Fri, 15 Mar 2024 00:00:00 +0000</pubDate><guid>https://wzh1213k.github.io/post/hugo-pitfalls/</guid><description>
-<![CDATA[<h1>用 Hugo 搭博客的一些坑</h1><p>作者：有个网友</p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Posts on 有个网友</title>
+    <link>https://wzh1213k.github.io/post/</link>
+    <description>Recent content from 有个网友</description>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    
+    <copyright>本博客所有文章除特别声明外，均采用 BY-NC-SA 许可协议。转载请注明出处！</copyright>
+    
+    <lastBuildDate>Wed, 09 Dec 2026 22:40:00 +0800</lastBuildDate>
+    
+    
+    <atom:link href="https://wzh1213k.github.io/post/index.xml" rel="self" type="application/rss&#43;xml" />
+    
+
+    
+    
+
+    <item>
+      <title>在博客里塞一台 GBA</title>
+      <link>https://wzh1213k.github.io/post/gba-emulator/</link>
+      <pubDate>Wed, 09 Dec 2026 22:40:00 &#43;0800</pubDate>
+      
+      <guid>https://wzh1213k.github.io/post/gba-emulator/</guid>
+      <description>
+        <![CDATA[<h1>在博客里塞一台 GBA</h1><p>作者：有个网友</p>
+        
+          <p>前几天深夜刷手机，刷到一段《黄金太阳》的战斗 BGM。我盯着屏幕愣了几秒，忽然想起抽屉最底下那台吃灰的 GBA，以及它大概已经漏液的电池。</p>
+<p>于是有了一个很没用的念头：能不能在博客里也塞一台？</p>
+        
+        <hr><p>本文2026-12-09首发于<a href='https://wzh1213k.github.io/'>有个网友</a>，最后修改于2026-12-09</p>]]>
+      </description>
+      
+        <category>折腾</category>
+      
+    </item>
+    
+    
+
+    <item>
+      <title>用 Hugo 搭博客的一些坑</title>
+      <link>https://wzh1213k.github.io/post/hugo-pitfalls/</link>
+      <pubDate>Fri, 15 Mar 2024 00:00:00 &#43;0000</pubDate>
+      
+      <guid>https://wzh1213k.github.io/post/hugo-pitfalls/</guid>
+      <description>
+        <![CDATA[<h1>用 Hugo 搭博客的一些坑</h1><p>作者：有个网友</p>
         
           记录从选主题到上线过程中踩过的坑：extended 版本、menus 配置、主题目录大小写。
         
-        <hr><p>本文2024-03-15首发于<a href='https://wzh1213k.github.io/'>有个网友</a>，最后修改于2024-03-15</p>]]></description><category>技术</category></item><item><title>Hello World</title><link>https://wzh1213k.github.io/post/hello-world/</link><pubDate>Mon, 01 Jan 2024 00:00:00 +0800</pubDate><guid>https://wzh1213k.github.io/post/hello-world/</guid><description>
-<![CDATA[<h1>Hello World</h1><p>作者：有个网友</p>
+        <hr><p>本文2024-03-15首发于<a href='https://wzh1213k.github.io/'>有个网友</a>，最后修改于2024-03-15</p>]]>
+      </description>
+      
+        <category>技术</category>
+      
+    </item>
+    
+    
+
+    <item>
+      <title>Hello World</title>
+      <link>https://wzh1213k.github.io/post/hello-world/</link>
+      <pubDate>Mon, 01 Jan 2024 00:00:00 &#43;0800</pubDate>
+      
+      <guid>https://wzh1213k.github.io/post/hello-world/</guid>
+      <description>
+        <![CDATA[<h1>Hello World</h1><p>作者：有个网友</p>
         
           <p>这是示例文章。把原项目 <code>content/posts/</code> 下的 4 篇文章复制到 <code>content/post/</code>（注意 Reimu 用的是 <code>post</code> 单数）即可。</p>
 <h2 id="一个小标题">
@@ -20,4 +82,12 @@
 </span></span></span><span class="line"><span class="cl"><span class="p">}</span><span class="w">
 </span></span></span></code></pre></div>
         
-        <hr><p>本文2024-01-01首发于<a href='https://wzh1213k.github.io/'>有个网友</a>，最后修改于2024-01-01</p>]]></description><category>生活</category></item></channel></rss>
+        <hr><p>本文2024-01-01首发于<a href='https://wzh1213k.github.io/'>有个网友</a>，最后修改于2024-01-01</p>]]>
+      </description>
+      
+        <category>生活</category>
+      
+    </item>
+    
+  </channel>
+</rss>
